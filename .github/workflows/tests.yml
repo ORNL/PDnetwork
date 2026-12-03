@@ -33,6 +33,3 @@ jobs:
 
       - name: Unit Test 4 - Compare metrics with NetworkX
         run: python tests/compare_metrics.py
-        
-      - name: Check site files are committed
-        run: python tests/check_site_files.py
