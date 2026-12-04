@@ -1,4 +1,4 @@
-# compare the site metrics with networkx
+# compare the site metrics with NetworkX
 
 import json
 import subprocess
