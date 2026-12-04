@@ -50,7 +50,7 @@ Many peridynamics researchers have already found value in the analyses of the pe
 # Tool demonstration
 We now show selected screenshots of the tool in use, highlighting its main features. First, we annotate all panels of the PDnetwork interface in \autoref{fig:interface} in its default view. While the network has multiple connected components, the PDnetwork interface displays only one connected component at a time, and the user can change the displayed component (with the largest connected component (LCC) set as the default, as shown in \autoref{fig:interface}).
 
-![Default PDnetwork interface.\label{fig:interface}](defaultview.png){width=85%}
+![Default PDnetwork interface.\label{fig:interface}](defaultview.PNG){width=85%}
 
 In the default view, the information pane has two tabs: **Component Nodes** and **All Publications**. We show these tabs in \autoref{fig:selected}. Note that the "All Publications" tab has a toggle for whether to filter the list of publications to only those in the currently displayed connected component.  
 
