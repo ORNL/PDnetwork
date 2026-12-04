@@ -1,0 +1,35 @@
+name: Tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -r scripts/requirements.txt
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          
+      - run: npm ci
+      
+      - name: Unit Test 1 - Check site files are committed
+        run: python tests/check_site_files.py
+        
+      - name: Unit Test 2 - Check author IDs match
+        run: python tests/check_ids.py
+
+      - name: Unit Test 3 - Test the obfuscation pipeline
+        run: python tests/obfuscation_pipeline.py
+
+      - name: Unit Test 4 - Compare metrics with NetworkX
+        run: python tests/compare_metrics.py
