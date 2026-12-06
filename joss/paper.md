@@ -13,11 +13,11 @@ authors:
     orcid: 0000-0003-3279-4231
     affiliation: "2"
 affiliations:
-  - name: Department of Mathematics, Georgia Institute of Technology, 225 North Ave NW, Atlanta, Georgia 30308, USA.
+  - name: Department of Mathematics, Purdue University, 150 North University Street, West Lafayette, Indiana 47907-2067, USA.
     index: 1
   - name: Computer Science and Mathematics Division, Oak Ridge National Laboratory, P.O. Box 2008, MS-6013, Oak Ridge, Tennessee 37831-6013, USA.
     index: 2
-date: 22 October 2026
+date: 6 December 2026
 bibliography: paper.bib
 license: BSD-3-Clause
 software_repository_url: https://github.com/ORNL/PDnetwork
@@ -65,7 +65,7 @@ When a node is selected, the information pane gets two new tabs, which we detail
 ![Information pane tabs when a node is selected.\label{fig:infoselected}](infoselected.png){width=85%}
 
 # AI usage disclosure
-The first few years of development of this codebase was done without usage of AI. Various Claude Opus models (up to version 5.5) were used in the last stages of the development to implement performance improvements, minor features, and data obfuscation. Claude Opus was also used to create and verify the compilation of the paper to the specified JOSS format.
+The first few years of development of this codebase was done without usage of AI. Various Claude Opus models (up to version 5.5) were used in the last stages of the development to implement performance improvements, minor features, and data obfuscation. Claude Opus was also used to create and verify the compilation of the paper to the specified JOSS format. The core design decisions were determined without AI assistance, and the authors reviewed and edited all AI code outputs.
 
 # Acknowledgements
 B. Dahal was supported by the U.S. Department of Energy, Office of Science, Office of Workforce Development for Teachers and Scientists (WDTS) under the Science Undergraduate Laboratory Internship program. P. Seleson was supported by the Laboratory Directed Research and Development Program of Oak Ridge National Laboratory, managed by UT-Battelle, LLC, for the U.S. Department of Energy.
