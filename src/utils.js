@@ -28,7 +28,6 @@ export function globalMetrics() {
 export function localMetrics(component, authorId) {
   const metrics = authorMetrics(component, authorId)
   return [
-    "<b>All names:</b> " + component.getNodeAttribute(authorId, 'fullname'),
     ...authorMetricDefinitions.map(metric =>
       `<b>${metric.label}:</b> ${metric.format ? metric.format(metrics[metric.key]) : metrics[metric.key]}`
     ),
