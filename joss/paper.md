@@ -17,7 +17,7 @@ affiliations:
     index: 1
   - name: Computer Science and Mathematics Division, Oak Ridge National Laboratory, P.O. Box 2008, MS-6013, Oak Ridge, Tennessee 37831-6013, USA.
     index: 2
-date: 6 December 2026
+date: 8 December 2026
 bibliography: paper.bib
 license: BSD-3-Clause
 software_repository_url: https://github.com/ORNL/PDnetwork
