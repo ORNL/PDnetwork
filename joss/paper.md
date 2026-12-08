@@ -58,7 +58,7 @@ In the default view, the information pane has two tabs: **Component Nodes** and 
 
 Users can select an author (also referred to as scientist in PDnetwork) by clicking on the corresponding node in the network (Panel G in \autoref{fig:interface}), clicking on the name in the information pane (Panel I in \autoref{fig:interface}),  or using the Scientist Selector search field (Panel D in \autoref{fig:interface}). After selecting an author, the content displayed in PDnetwork is updated to show information about the author. \autoref{fig:selectedview} illustrates the updated interface, using the selection of "Silling, Stewart A." as an example. The component and network information (Panel H in \autoref{fig:interface}) is replaced with information about the node representing the selected author (see Panels B and C in \autoref{fig:selectedview}), and the selected node and its neighbors are highlighted in the network (see Panel A in \autoref{fig:selectedview}).
 
-![PDnetwork interface when a node is selected.\label{fig:selectedview}](selectedview.png){width=85%}
+![PDnetwork interface when a node is selected. The closeness centrality of a node is inversely proportional to the sum of the lengths of the shortest paths from that node to all other nodes in the component. The betweenness centrality of a node is proportional the sum (over all pairs of other nodes in the component) of the fraction of shortest baths between each pair that pass through the given node \cite{newman2018networks}. \label{fig:selectedview}](selectedview.png){width=85%}
 
 When a node is selected, the information pane gets two new tabs, which we detail in \autoref{fig:infoselected}. The **Co-Authors** and **Publications** tabs both apply to the selected author.
 
