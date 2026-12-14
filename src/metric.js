@@ -2,8 +2,8 @@ import betweennessCentrality from 'graphology-metrics/centrality/betweenness';
 import closenessCentrality from 'graphology-metrics/centrality/closeness';
 
 const fourDecimals = value => Number(value).toFixed(4);
-// Preserve the ranking table's existing scaling; the panel shows raw centrality.
-const scaledCentrality = (value, graph) => Math.round(value * (graph.order - 1) * 10) / 10;
+// The ranking table shows the normalized centrality rounded to four decimals.
+const roundedCentrality = value => Math.round(value * 10000) / 10000;
 
 /**
  * To add an author metric, append one definition to authorMetricDefinitions:
@@ -47,13 +47,13 @@ export const authorMetricDefinitions = [
     key: 'close', label: 'Closeness centrality', columnTitle: 'Close',
     calculate: graph => closenessCentrality(graph),
     format: fourDecimals,
-    tableValue: scaledCentrality,
+    tableValue: roundedCentrality,
   },
   {
     key: 'btwn', label: 'Betweenness centrality', columnTitle: 'Between',
     calculate: graph => betweennessCentrality(graph, { normalized: true, getEdgeWeight: null }),
     format: fourDecimals,
-    tableValue: scaledCentrality,
+    tableValue: roundedCentrality,
   },
 ];
 
