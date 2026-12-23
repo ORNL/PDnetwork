@@ -26,7 +26,8 @@
     "predeploy": "npm run build",
     "deploy": "gh-pages -d dist",
     "start": "webpack serve --open --mode development",
-    "build": "webpack --mode production"
+    "build": "webpack --mode production",
+    "postbuild": "node -e \"require('fs').copyFileSync('src/papervisinfo.pdf', 'dist/papervisinfo.pdf')\""
   },
   "devDependencies": {
     "@babel/core": "^7.23.3",
